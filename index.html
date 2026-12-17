@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>B-Roll Finder: find B-roll and famous quote clips for your video</title>
+<meta name="description" content="Drop in your video. B-Roll Finder transcribes it, works out what each moment needs, and finds matching clips on YouTube, Instagram, Pinterest and more. Pick the seconds you want and download.">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --bg:#0f1115; --panel:#171a21; --line:#262a33; --text:#e8ebf1; --muted:#8a93a6; --accent:#F5A623; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; }
+  a { color:var(--accent); }
+  .wrap { max-width:1080px; margin:0 auto; padding:0 24px; }
+  header { display:flex; align-items:center; gap:10px; padding:22px 0; font-weight:700; }
+  header img { width:30px; height:30px; }
+  .hero { text-align:center; padding:48px 0 32px; }
+  h1 { font-size:clamp(32px,5vw,52px); line-height:1.1; margin:0 0 16px; letter-spacing:-.02em; }
+  h1 span { color:var(--accent); }
+  .lead { color:var(--muted); font-size:19px; max-width:680px; margin:0 auto 32px; }
+  .btn { display:inline-flex; align-items:center; gap:10px; background:var(--accent); color:#1a1205; font-weight:700; font-size:18px; padding:15px 28px; border-radius:10px; text-decoration:none; }
+  .btn:hover { filter:brightness(1.08); }
+  .btn:focus-visible { outline:3px solid #fff; outline-offset:3px; }
+  .small { color:var(--muted); font-size:14px; margin-top:12px; }
+  .shot { margin:40px auto 0; border:1px solid var(--line); border-radius:12px; overflow:hidden; box-shadow:0 30px 80px rgba(0,0,0,.5); }
+  .shot img { display:block; width:100%; height:auto; }
+  h2 { font-size:28px; margin:72px 0 24px; text-align:center; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:22px; }
+  .card b { display:block; font-size:17px; margin-bottom:6px; }
+  .card p { margin:0; color:var(--muted); font-size:15px; }
+  .num { display:inline-grid; place-items:center; width:30px; height:30px; border-radius:50%; background:var(--accent); color:#1a1205; font-weight:800; margin-bottom:12px; }
+  .sources { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; }
+  .sources span { border:1px solid var(--accent); color:var(--accent); border-radius:999px; padding:5px 14px; font-size:14px; }
+  details { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:14px 18px; margin-bottom:10px; }
+  summary { cursor:pointer; font-weight:600; }
+  details p { color:var(--muted); margin:10px 0 0; }
+  .cta { text-align:center; padding:72px 0 40px; }
+  footer { border-top:1px solid var(--line); color:var(--muted); font-size:13px; padding:24px 0 40px; text-align:center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><img src="icon.png" alt="">B-Roll Finder</header>
+
+  <section class="hero">
+    <h1>Find the perfect <span>B-roll</span> for your video</h1>
+    <p class="lead">Drop in your reel. B-Roll Finder listens to what you say, finds famous people saying the same thing, news footage and stock shots, and downloads just the seconds you need.</p>
+    <a class="btn" href="https://github.com/suyash012/broll-finder/releases/latest/download/B-Roll-Finder-Setup.exe">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3V5.5Zm0 13 7.5 1.1v-7H3v5.9Zm8.4 1.2L21 21v-8.5h-9.6v7.2Zm0-15.4v7.2H21V3l-9.6 1.3Z"/></svg>
+      Download for Windows
+    </a>
+    <p class="small">Free · Windows 10 and 11 · 138 MB · Everything included, nothing else to install</p>
+    <div class="shot"><img src="screenshot.jpg" alt="B-Roll Finder showing clip ideas for a video about India's economy and YouTube results for Mukesh Ambani" width="1783" height="1002"></div>
+  </section>
+
+  <h2>How it works</h2>
+  <div class="grid">
+    <div class="card"><div class="num">1</div><b>Drop your video</b><p>It's transcribed automatically, in Hindi, English or Hinglish. Or just type your topic.</p></div>
+    <div class="card"><div class="num">2</div><b>Get clip ideas</b><p>For each moment it suggests what to show: famous people saying the same line, news footage, or stock shots.</p></div>
+    <div class="card"><div class="num">3</div><b>Search everywhere</b><p>One click searches YouTube, Instagram, Pinterest, X and more, with previews right in the app.</p></div>
+    <div class="card"><div class="num">4</div><b>Cut and download</b><p>Pick the exact seconds, or let "Find the line" jump to where the quote is said. Clips save in up to 1080p.</p></div>
+  </div>
+
+  <h2>Searches all these sources</h2>
+  <div class="sources">
+    <span>YouTube</span><span>Instagram</span><span>Pinterest</span><span>X / Twitter</span><span>Facebook</span><span>Dailymotion</span><span>Vimeo</span><span>TikTok</span><span>Pexels</span><span>Pixabay</span>
+  </div>
+
+  <h2>Questions</h2>
+  <details><summary>Windows says "Windows protected your PC". Is it safe?</summary><p>That message appears for new apps that aren't code-signed yet. Click <b>More info</b>, then <b>Run anyway</b>.</p></details>
+  <details><summary>Do I need to sign up or add API keys?</summary><p>No. It works straight after installing. You can add your own keys in Settings if you want.</p></details>
+  <details><summary>Where do the clips go?</summary><p>Into <b>Downloads\B-Rolls</b>, in a folder named after your project. You can change this in Settings.</p></details>
+  <details><summary>Some Instagram posts won't download.</summary><p>Some posts need you to be signed in. In Settings, choose the browser where you're logged in to Instagram, and the app will use that sign-in.</p></details>
+  <details><summary>Can I use the clips in my videos?</summary><p>Clips belong to their creators. Use short excerpts with credit, follow each platform's rules, and get permission when you need it.</p></details>
+
+  <section class="cta">
+    <a class="btn" href="https://github.com/suyash012/broll-finder/releases/latest/download/B-Roll-Finder-Setup.exe">Download B-Roll Finder</a>
+  </section>
+</div>
+<footer>B-Roll Finder · Made for video creators</footer>
+</body>
+</html>
